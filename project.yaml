@@ -1,0 +1,25 @@
+id: "05"
+slug: digital-pathology
+name: "Digital Pathology"
+zh_name: "數位系統病理學"
+status: concept
+maturity: blueprint
+core_question: "系統如何從局部缺陷、慢性漂移與隱藏耦合，逐步退化成事故？"
+building_concept: "Building Pathology（建築病理）"
+entities:
+  - Symptom
+  - Defect
+  - Trigger
+  - Mechanism
+  - Incident
+  - Intervention
+metrics:
+  - degradation_velocity
+  - recurrence_rate
+  - latent_defect_age
+  - coupling_amplification
+  - repair_effectiveness
+governance:
+  consequential_decision: human-review-required
+  production_data: prohibited-in-blueprint
+  evidence_provenance: required
